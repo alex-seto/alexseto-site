@@ -25,7 +25,7 @@ const LINES: BootLine[] = [
   { text: '', speed: 0 },
   { text: '  FILE REF:    #2847-ALPHA', speed: 24, color: 'dim' },
   { text: '  SUBJECT:     ALEXANDER SETO', speed: 24, color: 'default' },
-  { text: '  LOCATION:    BROOKLYN, NY  [40.6782°N, 73.9442°W]', speed: 18, color: 'dim' },
+  { text: '  LOCATION:    BROOKLYN, NY  [40.6904°N, 73.9769°W]', speed: 18, color: 'dim' },
   { text: '  STATUS:      ██████ [ACTIVE]', speed: 24, color: 'green' },
   { text: '  CLEARANCE:   ████████████ [VERIFIED]', speed: 24, color: 'green' },
   { text: '  LAST SYNC:   2026-03-22T23:47:03Z', speed: 24, color: 'dim' },

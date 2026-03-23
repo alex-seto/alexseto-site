@@ -172,6 +172,44 @@ function OverviewContent() {
   )
 }
 
+function ContactContent() {
+  return (
+    <div className="p-6 space-y-8">
+      <p className="text-xs">
+        <span className="text-phosphor/50">~/seto</span>
+        <span className="text-ash-muted"> $ cat </span>
+        <span className="text-ash-dim">contact.txt</span>
+      </p>
+
+      <div>
+        <p className="text-[10px] text-ash-muted tracking-[0.3em] mb-5">// contact — SETO, ALEXANDER D.</p>
+        <div className="space-y-3">
+          <div className="flex gap-6 text-xs">
+            <span className="text-ash-muted w-16 shrink-0 text-[10px]">email</span>
+            <a
+              href="mailto:alexanderseto.business@gmail.com"
+              className="text-ash-dim hover:text-phosphor transition-colors duration-150"
+            >
+              alexanderseto.business@gmail.com
+            </a>
+          </div>
+          <div className="flex gap-6 text-xs">
+            <span className="text-ash-muted w-16 shrink-0 text-[10px]">linkedin</span>
+            <a
+              href="https://www.linkedin.com/in/alexseto/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-ash-dim hover:text-phosphor transition-colors duration-150"
+            >
+              linkedin.com/in/alexseto
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  )
+}
+
 function ResumeContent() {
   return (
     <div className="p-6 space-y-10">
@@ -258,6 +296,7 @@ const FILES = [
   { id: 'status',   name: 'status',   ext: '.sys', size: '1.8K', date: 'Mar 22' },
   { id: 'resume',   name: 'resume',   ext: '.pdf', size: '89K',  date: 'Mar 15' },
   { id: 'blog',     name: 'blog',     ext: '.md',  size: '12K',  date: 'Mar 10' },
+  { id: 'contact',  name: 'contact',  ext: '.txt', size: '512B', date: 'Mar 23' },
 ]
 
 function StatusContent() {
@@ -295,6 +334,7 @@ function getWindowContent(id: string) {
   if (id === 'resume')   return <ResumeContent />
   if (id === 'overview') return <OverviewContent />
   if (id === 'status')   return <StatusContent />
+  if (id === 'contact')  return <ContactContent />
   const file = FILES.find(f => f.id === id)!
   return <BlankTerminal name={file.name} ext={file.ext} />
 }
