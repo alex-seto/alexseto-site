@@ -29,13 +29,13 @@ module.exports = {
         sans: ['var(--font-inter)', 'system-ui', 'sans-serif'],
       },
       animation: {
-        blink: 'blink 1s step-end infinite',
+        blink:        'blink 1s step-end infinite',
         'pulse-slow': 'pulse 2.5s ease-in-out infinite',
       },
       keyframes: {
         blink: {
           '0%, 100%': { opacity: '1' },
-          '50%': { opacity: '0' },
+          '50%':       { opacity: '0' },
         },
       },
     },

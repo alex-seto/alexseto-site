@@ -167,7 +167,7 @@ export default function BootSequence({ onComplete }: { onComplete: () => void })
               transition={{ delay: 0.4 }}
               className="text-[10px] text-ash-muted tracking-widest"
             >
-              SECURE CONNECTION ESTABLISHED — ALL ACTIVITY LOGGED
+              SECURE CONNECTION ESTABLISHED — NO ACTIVITY LOGGED
             </motion.p>
           )}
         </div>
